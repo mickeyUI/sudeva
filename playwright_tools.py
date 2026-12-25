@@ -201,7 +201,7 @@ def prune_older_get_links(
 
 
 genai_client = genai.Client(
-    api_key=os.environ.get("GEMINI_API_KEY_DAGNE") or os.environ.get("GEMINI_API_KEY")
+    api_key=os.environ.get("GEMINI_API_KEY")
 )
 
 
